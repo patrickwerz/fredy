@@ -1,0 +1,40 @@
+README.md
+  h_37bd91732473d8 20,282,284,337
+doc/providers.md
+  h_37bd91732473d8 10,21-22,134-152
+lib/provider/versteigerungspool.js
+  h_37bd91732473d8 1-508
+test/offlineFixtures.js
+  h_37bd91732473d8 238
+test/provider/byUrl/roster.test.js
+  h_37bd91732473d8 34
+test/provider/providerPaging.test.js
+  h_37bd91732473d8 131-137
+test/provider/testProvider.json
+  h_37bd91732473d8 99-102
+test/provider/versteigerungspool.test.js
+  h_37bd91732473d8 1-290
+test/services/tracking/priceRange.test.js
+  h_37bd91732473d8 174-178
+test/testFixtures/versteigerungspool.html
+  h_37bd91732473d8 1-26
+test/testFixtures/versteigerungspool_detail.html
+  h_37bd91732473d8 1-59
+tools/testFixtures/providers/index.js
+  h_37bd91732473d8 29,35
+tools/testFixtures/providers/versteigerungspool.js
+  h_37bd91732473d8 1-48
+ui/src/services/providerOrder.js
+  h_37bd91732473d8 62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b43ad3ecd6a64b6e494a96c86459f5295fd46041",
+  "prompts": {},
+  "humans": {
+    "h_37bd91732473d8": {
+      "author": "Patrick Werz <patrick.werz@showpad.com>"
+    }
+  }
+}
