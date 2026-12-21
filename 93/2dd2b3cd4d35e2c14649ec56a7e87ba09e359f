@@ -1,0 +1,20 @@
+doc/providers.md
+  h_37bd91732473d8 146-148
+lib/provider/versteigerungspool.js
+  h_37bd91732473d8 15-19,21,58-59,282-303,311-313,325-353,511-512
+test/provider/providerPaging.test.js
+  h_37bd91732473d8 133-136
+test/provider/versteigerungspool.test.js
+  h_37bd91732473d8 55,267-269,277-279,293-324
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "932dd2b3cd4d35e2c14649ec56a7e87ba09e359f",
+  "prompts": {},
+  "humans": {
+    "h_37bd91732473d8": {
+      "author": "Patrick Werz <patrick.werz@showpad.com>"
+    }
+  }
+}
